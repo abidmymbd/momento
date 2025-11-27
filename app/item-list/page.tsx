@@ -95,7 +95,9 @@ export default function ItemListPage() {
                             <p className="text-gray-600 text-sm line-clamp-2 mb-2">{item.description}</p>
                             <div className="flex justify-between items-center">
                                 <span className="font-bold">{item.price}</span>
-                                <Link href={`/item/${item.id}`} className="btn btn-sm bg-[#8076a3] text-white">Details</Link>
+                                <button
+                                    // href={`/item/${item.id}`}
+                                    className="btn btn-sm bg-[#8076a3] text-white">Details</button>
                             </div>
                         </div>
                     </div>

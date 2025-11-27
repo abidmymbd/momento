@@ -16,7 +16,7 @@ export default function RootLayout({
 
   useEffect(() => {
     // Firebase Auth listener
-    const unsubscribe = onAuthStateChanged(auth, (currentUser) => {
+    const unsubscribe = onAuthStateChanged(auth, currentUser => {
       setUser(currentUser);
     });
 
